@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # InvTrack — Inventory & Order Management System
 
 A full-stack Inventory & Order Management System built with React, FastAPI, PostgreSQL, and Docker.
@@ -196,3 +197,6 @@ inventory-app/
 - [ ] Docker Hub image: `docker.io/YOUR_USERNAME/inventory-backend:latest`
 - [ ] Live frontend URL (Vercel/Netlify)
 - [ ] Live backend API URL (Render/Railway)
+=======
+# inventory-app
+>>>>>>> 780b789b6ddf3f1afbe88b4a5cc7494df09e0315
